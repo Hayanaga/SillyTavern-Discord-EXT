@@ -7,6 +7,7 @@
 // /Volumes/980Pro/Workspace/AI/shared/customize-spec.md.
 
 import { escapeHtml, t } from './ui.js';
+import { hexField } from './lib/hex-field.js';
 
 const STYLE_ID = 'dsc-custom-style';
 const PAGE_ID = 'dsc-customize';
@@ -539,7 +540,7 @@ function nameColorsEditor() {
             clear.hidden = true;
             changed();
         });
-        row.append(picker, text, clear);
+        row.append(picker, hexField(picker, { prefix: 'dsc' }), text, clear);
         holder.append(row);
     }
     return holder;

@@ -316,6 +316,18 @@ body.discord-theme .dsc-cz-name {
     font-weight: 500;
 }
 
+body.discord-theme .dsc-cz-name input.dsc-hex.text_pole {
+    flex: none;
+    width: 6.5em;
+    margin: 0;
+    font-family: var(--dsc-font-code, monospace);
+    font-size: 13px;
+}
+
+body.discord-theme .dsc-hex[aria-invalid] {
+    border-color: var(--dsc-red, #f23f43);
+}
+
 body.discord-theme .dsc-cz-name span {
     flex: 1;
     min-width: 0;
